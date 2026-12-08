@@ -13,6 +13,7 @@ Each lab has the configuration, screenshots as evidence, the problems I ran into
 | 03 | [Configure DHCP on a Wireless Router](03-dhcp-wireless-router/) | DHCP pool, gateway change, lease renewal, APIPA troubleshooting | ✅ Completed |
 | 04 | [Examine NAT on a Wireless Router](04-nat-wireless-router/) | NAT/PAT, private vs. public IPv4, packet header analysis (Simulation mode) | ✅ Completed |
 | 05 | [Identify MAC and IP Addresses](05-mac-and-ip-addresses/) | Hop-by-hop MAC vs. end-to-end IP, local vs. remote delivery, 802.11 frame | ✅ Completed |
+| 06 | [Observe Traffic Flow in a Routed Network](06-traffic-flow-routed-network/) | Broadcast domains, ARP request/reply, segmentation with a router, DHCP renewal | ✅ Completed |
 
 ## Author
 
