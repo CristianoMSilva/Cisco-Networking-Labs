@@ -16,6 +16,7 @@ Each lab has the configuration, screenshots as evidence, the problems I ran into
 | 06 | [Observe Traffic Flow in a Routed Network](06-traffic-flow-routed-network/) | Broadcast domains, ARP request/reply, segmentation with a router, DHCP renewal | ✅ Completed |
 | 07 | [Create a LAN](07-create-a-lan/) | Cabling, power-on, DHCP vs. static addressing, DNS, ipconfig /all, tracert | ✅ Completed |
 | 08 | [Client Interaction (DNS + HTTP)](08-client-interaction/) | DNS resolution, HTTP, UDP vs. TCP, ports 53/80, OSI layers (Simulation mode) | ✅ Completed |
+| 09 | [Observe Web Requests (TCP + HTTP)](09-observe-web-requests/) | TCP three-way handshake, HTML vs. rendered page, complex PDU, protocol overhead | ✅ Completed |
 
 ## Author
 
