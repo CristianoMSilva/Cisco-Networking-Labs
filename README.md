@@ -15,6 +15,7 @@ Each lab has the configuration, screenshots as evidence, the problems I ran into
 | 05 | [Identify MAC and IP Addresses](05-mac-and-ip-addresses/) | Hop-by-hop MAC vs. end-to-end IP, local vs. remote delivery, 802.11 frame | ✅ Completed |
 | 06 | [Observe Traffic Flow in a Routed Network](06-traffic-flow-routed-network/) | Broadcast domains, ARP request/reply, segmentation with a router, DHCP renewal | ✅ Completed |
 | 07 | [Create a LAN](07-create-a-lan/) | Cabling, power-on, DHCP vs. static addressing, DNS, ipconfig /all, tracert | ✅ Completed |
+| 08 | [Client Interaction (DNS + HTTP)](08-client-interaction/) | DNS resolution, HTTP, UDP vs. TCP, ports 53/80, OSI layers (Simulation mode) | ✅ Completed |
 
 ## Author
 
