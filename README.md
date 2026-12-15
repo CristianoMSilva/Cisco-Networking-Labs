@@ -20,6 +20,7 @@ Each lab has the configuration, screenshots as evidence, the problems I ran into
 | 10 | [Use FTP Services](10-ftp-services/) | FTP put/get/rename/delete, reply codes, ports 20/21, clear-text credentials (Simulation mode) | ✅ Completed |
 | 11 | [Use Telnet and SSH](11-telnet-ssh/) | Remote access, Telnet refused vs. SSH accepted, ipconfig /all, encrypted vs. clear-text traffic | ✅ Completed |
 | 12 | [Troubleshooting with ipconfig](12-ipconfig-troubleshooting/) | Baseline comparison, wrong subnet, missing gateway/DNS, verify after every change | ✅ Completed |
+| 13 | [Troubleshooting with ping](13-ping-troubleshooting/) | Ping by name vs. by IP, isolating a DNS fault, wrong DNS server, baseline comparison | ✅ Completed |
 
 ## Author
 
