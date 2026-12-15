@@ -18,6 +18,7 @@ Each lab has the configuration, screenshots as evidence, the problems I ran into
 | 08 | [Client Interaction (DNS + HTTP)](08-client-interaction/) | DNS resolution, HTTP, UDP vs. TCP, ports 53/80, OSI layers (Simulation mode) | ✅ Completed |
 | 09 | [Observe Web Requests (TCP + HTTP)](09-observe-web-requests/) | TCP three-way handshake, HTML vs. rendered page, complex PDU, protocol overhead | ✅ Completed |
 | 10 | [Use FTP Services](10-ftp-services/) | FTP put/get/rename/delete, reply codes, ports 20/21, clear-text credentials (Simulation mode) | ✅ Completed |
+| 11 | [Use Telnet and SSH](11-telnet-ssh/) | Remote access, Telnet refused vs. SSH accepted, ipconfig /all, encrypted vs. clear-text traffic | ✅ Completed |
 
 ## Author
 
